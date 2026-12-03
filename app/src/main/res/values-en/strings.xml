@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HYR Player</string>
+    <string name="app_subtitle">UyghurAI All-Format Video Player</string>
+    <string name="uyghurai_brand">UyghurAI Group</string>
+    <string name="uyghurai_footer">UyghurAI Sub-tool • 100% Offline &amp; Zero-Telemetry</string>
+    <string name="kutadgu_quote">“Seek knowledge, for knowledge illuminates your path.” — Yusuf Khass Hajib</string>
+    <string name="kutadgu_quote_empty">“Orderly work leads one to fulfillment.” — Kutadgu Bilig</string>
+
+    <!-- Navigation -->
+    <string name="nav_videos">Videos</string>
+    <string name="nav_folders">Folders</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_vault">Private</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Library & Folders -->
+    <string name="search_videos">Search videos…</string>
+    <string name="sort_by">Sort by</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_date">Date</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_duration">Duration</string>
+    <string name="empty_videos_title">No videos found</string>
+    <string name="empty_videos_desc">Grant storage permission or rescan to detect videos on internal storage and SD card.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="refresh_scan">Rescan Library</string>
+    <string name="recent_videos">Recently Played</string>
+    <string name="all_videos">All Videos</string>
+    <string name="videos_count">%1$d videos</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share">Share</string>
+    <string name="action_move_to_vault">Move to Private Folder</string>
+    <string name="action_add_to_playlist">Add to Playlist</string>
+    <string name="action_details">File Details</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="new_playlist">New Playlist</string>
+    <string name="playlist_name_hint">Enter playlist name</string>
+
+    <!-- Player Controls -->
+    <string name="player_speed">Playback Speed</string>
+    <string name="player_subtitles">Subtitles</string>
+    <string name="player_audio_tracks">Audio Track</string>
+    <string name="player_equalizer">Equalizer</string>
+    <string name="player_sleep_timer">Sleep Timer</string>
+    <string name="player_night_mode">Night Mode</string>
+    <string name="player_background_play">Background Play</string>
+    <string name="player_pip">Picture-in-Picture</string>
+    <string name="player_cast_local">Local TV Cast</string>
+    <string name="player_lock_screen">Lock Screen</string>
+    <string name="player_unlock_screen">Unlock Screen</string>
+    <string name="player_aspect_ratio">Aspect Ratio</string>
+    <string name="player_decoder">Decoder</string>
+    <string name="player_ab_repeat">A-B Repeat</string>
+    <string name="player_screenshot">Screenshot</string>
+    <string name="player_mute">Mute</string>
+    <string name="player_unmute">Unmute</string>
+    <string name="player_volume_boost">Volume Boost</string>
+    <string name="player_load_local_subtitle">Load Local Subtitle File</string>
+    <string name="player_subtitle_delay">Subtitle Sync (ms)</string>
+    <string name="player_brightness">Brightness</string>
+    <string name="player_volume">Volume</string>
+    <string name="sleep_off">Off</string>
+    <string name="sleep_minutes">%1$d min</string>
+    <string name="cast_offline_notice">Privacy-safe offline casting opens Android Wireless Display (Miracast) settings without internet access.</string>
+
+    <!-- Private Vault -->
+    <string name="vault_title">Private Folder (AES-256)</string>
+    <string name="vault_setup_pin">Set a 4–8 digit PIN</string>
+    <string name="vault_enter_pin">Enter your PIN</string>
+    <string name="vault_unlock_biometric">Unlock with Biometrics</string>
+    <string name="vault_pin_wrong">Incorrect PIN. Please try again.</string>
+    <string name="vault_locked_out">Too many wrong attempts. Wait %1$d seconds.</string>
+    <string name="vault_empty">Your Private Folder is empty. Files moved here are encrypted at rest with AES-256-GCM.</string>
+    <string name="vault_export_video">Restore from Private Folder</string>
+    <string name="vault_secure_wipe">Secure Wipe Vault</string>
+
+    <!-- Settings & About -->
+    <string name="settings_language">App Language</string>
+    <string name="lang_ug">ئۇيغۇرچە (Uyghur — Default)</string>
+    <string name="lang_ar">العربية (Arabic)</string>
+    <string name="lang_en">English</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="theme_system">Follow System</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_dark">Dark Mode</string>
+    <string name="settings_decoder">Default Decoder</string>
+    <string name="settings_data_sovereignty">Data Sovereignty &amp; Backup</string>
+    <string name="settings_export_json">Export Backup (JSON)</string>
+    <string name="settings_import_json">Import Backup (JSON)</string>
+    <string name="settings_view_logs">View Local Logs (logs/)</string>
+    <string name="settings_about">About HYR Player</string>
+    <string name="about_description">HYR Player is an official UyghurAI Group sub-tool: a clean, 100% offline, zero-telemetry all-format 4K video player built for East Turkistanis and privacy-first users.</string>
+    <string name="about_version">Version: v1.0.0</string>
+    <string name="about_security_badge">Internet Permission: Zero • Trackers: Zero • AES-256 Vault</string>
+
+    <!-- Resilient Error Messages -->
+    <string name="error_codec_unsupported">Hardware decoder does not support this codec. Switch to Software (SW) decoding in player controls.</string>
+    <string name="error_file_not_found">Video file was not found or moved. Please rescan your library.</string>
+    <string name="error_permission_denied">Permission denied while reading file. Enable storage permission in system settings.</string>
+    <string name="error_generic_playback">Unable to play this video. Verify the file is intact and try again.</string>
+    <string name="error_vault_crypto">Encryption error occurred. Ensure sufficient free storage space is available.</string>
+    <string name="error_export_failed">Export failed. Verify write access to the selected folder.</string>
+    <string name="success_export">Data exported successfully.</string>
+    <string name="success_import">Data imported successfully.</string>
+</resources>

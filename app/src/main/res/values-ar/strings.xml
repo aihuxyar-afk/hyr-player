@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HYR Player</string>
+    <string name="app_subtitle">مشغل الفيديو الاحترافي من UyghurAI</string>
+    <string name="uyghurai_brand">مجموعة UyghurAI</string>
+    <string name="uyghurai_footer">أداة من UyghurAI • يعمل 100% بدون إنترنت وبأمان كامل</string>
+    <string name="kutadgu_quote">«اطلب العلم، فبالعلم يُنير دربك.» — يوسف خاص حاجب</string>
+    <string name="kutadgu_quote_empty">«من أتقن عمله بنظام بلغ مقصده.» — قوتادغو بيليك</string>
+
+    <!-- Navigation -->
+    <string name="nav_videos">الفيديوهات</string>
+    <string name="nav_folders">المجلدات</string>
+    <string name="nav_playlists">القوائم</string>
+    <string name="nav_vault">الخاص</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Library & Folders -->
+    <string name="search_videos">ابحث عن فيديو…</string>
+    <string name="sort_by">ترتيب حسب</string>
+    <string name="sort_name">الاسم</string>
+    <string name="sort_date">التاريخ</string>
+    <string name="sort_size">الحجم</string>
+    <string name="sort_duration">المدة</string>
+    <string name="empty_videos_title">لم يتم العثور على فيديوهات</string>
+    <string name="empty_videos_desc">امنح إذن التخزين أو أعد الفحص لاكتشاف جميع الفيديوهات على جهازك وبطاقة SD.</string>
+    <string name="grant_permission">منح الإذن</string>
+    <string name="refresh_scan">إعادة الفحص</string>
+    <string name="recent_videos">المشاهدات الأخيرة</string>
+    <string name="all_videos">جميع الفيديوهات</string>
+    <string name="videos_count">%1$d فيديو</string>
+    <string name="action_rename">إعادة التسمية</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_move_to_vault">نقل إلى المجلد الخاص</string>
+    <string name="action_add_to_playlist">إضافة إلى قائمة تشغيل</string>
+    <string name="action_details">تفاصيل الملف</string>
+    <string name="confirm">تأكيد</string>
+    <string name="cancel">إلغاء</string>
+    <string name="close">إغلاق</string>
+    <string name="new_playlist">قائمة تشغيل جديدة</string>
+    <string name="playlist_name_hint">أدخل اسم القائمة</string>
+
+    <!-- Player Controls -->
+    <string name="player_speed">سرعة التشغيل</string>
+    <string name="player_subtitles">الترجمة</string>
+    <string name="player_audio_tracks">مسار الصوت</string>
+    <string name="player_equalizer">معادل الصوت</string>
+    <string name="player_sleep_timer">مؤقت النوم</string>
+    <string name="player_night_mode">الوضع الليلي</string>
+    <string name="player_background_play">التشغيل في الخلفية</string>
+    <string name="player_pip">نافذة عائمة (PiP)</string>
+    <string name="player_cast_local">إرسال محلي إلى التلفزيون</string>
+    <string name="player_lock_screen">قفل الشاشة</string>
+    <string name="player_unlock_screen">فتح القفل</string>
+    <string name="player_aspect_ratio">نسبة العرض</string>
+    <string name="player_decoder">مفكك الترميز</string>
+    <string name="player_ab_repeat">تكرار A-B</string>
+    <string name="player_screenshot">لقطة شاشة</string>
+    <string name="player_mute">كتم الصوت</string>
+    <string name="player_unmute">إلغاء الكتم</string>
+    <string name="player_volume_boost">تضخيم الصوت</string>
+    <string name="player_load_local_subtitle">تحميل ملف ترجمة محلي</string>
+    <string name="player_subtitle_delay">تزامن الترجمة (مللي ثانية)</string>
+    <string name="player_brightness">السطوع</string>
+    <string name="player_volume">مستوى الصوت</string>
+    <string name="sleep_off">إيقاف</string>
+    <string name="sleep_minutes">%1$d دقيقة</string>
+    <string name="cast_offline_notice">بث محلي آمن بدون إنترنت: سيتم فتح إعدادات العرض اللاسلكي (Wireless Display) للنظام.</string>
+
+    <!-- Private Vault -->
+    <string name="vault_title">المجلد الخاص (AES-256)</string>
+    <string name="vault_setup_pin">أنشئ رمز PIN جديداً (4 إلى 8 أرقام)</string>
+    <string name="vault_enter_pin">أدخل رمز PIN</string>
+    <string name="vault_unlock_biometric">فتح بالبصمة</string>
+    <string name="vault_pin_wrong">رمز PIN غير صحيح. حاول مرة أخرى.</string>
+    <string name="vault_locked_out">محاولات خاطئة كثيرة. انتظر %1$d ثانية.</string>
+    <string name="vault_empty">لا توجد فيديوهات في المجلد الخاص. يتم تشفير جميع الملفات محلياً بتقنية AES-256-GCM.</string>
+    <string name="vault_export_video">إخراج من المجلد الخاص</string>
+    <string name="vault_secure_wipe">مسح آمن للمجلد الخاص</string>
+
+    <!-- Settings & About -->
+    <string name="settings_language">لغة التطبيق</string>
+    <string name="lang_ug">ئۇيغۇرچە (الأويغورية)</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_en">English (الإنجليزية)</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="theme_system">تلقائي حسب النظام</string>
+    <string name="theme_light">الوضع النهاري</string>
+    <string name="theme_dark">الوضع الليلي</string>
+    <string name="settings_decoder">مفكك الترميز الافتراضي</string>
+    <string name="settings_data_sovereignty">سيادة البيانات والنسخ الاحتياطي</string>
+    <string name="settings_export_json">تصدير البيانات بصيغة JSON</string>
+    <string name="settings_import_json">استيراد البيانات من JSON</string>
+    <string name="settings_view_logs">عرض السجلات المحلية (logs/)</string>
+    <string name="settings_about">حول الأداة</string>
+    <string name="about_description">HYR Player — مشغل فيديو احترافي بكل الصيغ من تطوير مجموعة UyghurAI، يعمل 100% بدون إنترنت، خالٍ تماماً من الإعلانات والتتبع.</string>
+    <string name="about_version">الإصدار: v1.0.0</string>
+    <string name="about_security_badge">إذن الإنترنت: صفر • حزم تتبع: صفر • تشفير AES-256</string>
+
+    <!-- Resilient Error Messages -->
+    <string name="error_codec_unsupported">ترميز الفيديو غير مدعوم بالعتاد. جرّب التبديل إلى فك الترميز البرمجي (SW).</string>
+    <string name="error_file_not_found">ملف الفيديو غير موجود أو تم نقله. أعد فحص المكتبة.</string>
+    <string name="error_permission_denied">لا يوجد إذن لقراءة الملف. يرجى تفعيل إذن التخزين من إعدادات النظام.</string>
+    <string name="error_generic_playback">حدث خطأ أثناء تشغيل الفيديو. تأكد من سلامة الملف وحاول مجدداً.</string>
+    <string name="error_vault_crypto">حدث خطأ أثناء التشفير. تأكد من توفر مساحة تخزين كافية.</string>
+    <string name="error_export_failed">فشل التصدير. تحقق من صلاحية الكتابة في المجلد المختار.</string>
+    <string name="success_export">تم تصدير البيانات بنجاح.</string>
+    <string name="success_import">تم استيراد البيانات بنجاح.</string>
+</resources>

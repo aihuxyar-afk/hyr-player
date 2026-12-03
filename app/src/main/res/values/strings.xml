@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HYR Player</string>
+    <string name="app_subtitle">UyghurAI كەسپىي ۋىدېئو قويغۇچ</string>
+    <string name="uyghurai_brand">UyghurAI گۇرۇپپىسى</string>
+    <string name="uyghurai_footer">UyghurAI تارماق قۇرالى • %100 تورسىز ۋە بىخەتەر</string>
+    <string name="kutadgu_quote">«بىلىم ئال، بىلىم بىلەن يولۇڭ يورۇسۇن.» — يۈسۈپ خاس ھاجىپ</string>
+    <string name="kutadgu_quote_empty">«ئىشنى رەتلىك قىلغان كىشى مۇرادىغا يېتەر.» — قۇتادغۇبىلىك</string>
+
+    <!-- Navigation -->
+    <string name="nav_videos">ۋىدېئولار</string>
+    <string name="nav_folders">قىسقۇچلار</string>
+    <string name="nav_playlists">تىزىملىكلەر</string>
+    <string name="nav_vault">مەخپىي</string>
+    <string name="nav_settings">تەڭشەكلەر</string>
+
+    <!-- Library & Folders -->
+    <string name="search_videos">ۋىدېئو ئىزدەش…</string>
+    <string name="sort_by">تەرتىپلەش</string>
+    <string name="sort_name">ئىسمى بويىچە</string>
+    <string name="sort_date">ۋاقتى بويىچە</string>
+    <string name="sort_size">چوڭلۇقى بويىچە</string>
+    <string name="sort_duration">ئۇزۇنلۇقى بويىچە</string>
+    <string name="empty_videos_title">ھازىرچە ۋىدېئو تېپىلمىدى</string>
+    <string name="empty_videos_desc">ئۈسكۈنىڭىز ياكى SD كارتىدىكى ۋىدېئولارنى كۆرۈش ئۈچۈن ساقلىغۇچ ئىجازىتى بېرىڭ ياكى يېڭىلاڭ.</string>
+    <string name="grant_permission">ئىجازەت بېرىش</string>
+    <string name="refresh_scan">قايتا سىكانېرلاش</string>
+    <string name="recent_videos">يېقىندا كۆرگەنلەر</string>
+    <string name="all_videos">بارلىق ۋىدېئولار</string>
+    <string name="videos_count">%1$d ۋىدېئو</string>
+    <string name="action_rename">ئىسىم ئۆزگەرتىش</string>
+    <string name="action_delete">ئۆچۈرۈش</string>
+    <string name="action_share">ھەمبەھىرلەش</string>
+    <string name="action_move_to_vault">مەخپىي قىسقۇچقا يۆتكەش</string>
+    <string name="action_add_to_playlist">تىزىملىككە قوشۇش</string>
+    <string name="action_details">تەپسىلىي ئۇچۇر</string>
+    <string name="confirm">جەزملەشتۈرۈش</string>
+    <string name="cancel">بىكار قىلىش</string>
+    <string name="close">تاقاش</string>
+    <string name="new_playlist">يېڭى قويۇش تىزىملىكى</string>
+    <string name="playlist_name_hint">تىزىملىك نامىنى كىرگۈزۈڭ</string>
+
+    <!-- Player Controls -->
+    <string name="player_speed">قويۇش سۈرئىتى</string>
+    <string name="player_subtitles">ئىزاھات (خەت)</string>
+    <string name="player_audio_tracks">ئاۋاز يولى</string>
+    <string name="player_equalizer">ئاۋاز تەڭشىگۈچ</string>
+    <string name="player_sleep_timer">ئۇيقۇ ۋاقىتچىسى</string>
+    <string name="player_night_mode">كېچىلىك ھالەت</string>
+    <string name="player_background_play">ئارقا سۇپىدا قويۇش</string>
+    <string name="player_pip">لەيلىمە كۆزنەك (PiP)</string>
+    <string name="player_cast_local">تېلېۋىزورغا يەرلىك ئۇلاش</string>
+    <string name="player_lock_screen">ئېكران قۇلۇپلاش</string>
+    <string name="player_unlock_screen">قۇلۇپنى ئېچىش</string>
+    <string name="player_aspect_ratio">ئېكران نىسبىتى</string>
+    <string name="player_decoder">دېكودلىغۇچ</string>
+    <string name="player_ab_repeat">A-B تەكرارلاش</string>
+    <string name="player_screenshot">ئېكران كەسمىسى</string>
+    <string name="player_mute">ئۈنسىز قىلىش</string>
+    <string name="player_unmute">ئاۋازنى ئېچىش</string>
+    <string name="player_volume_boost">ئاۋاز كۈچەيتىش</string>
+    <string name="player_load_local_subtitle">يەرلىك ئىزاھات ھۆججىتى يۈكلەش</string>
+    <string name="player_subtitle_delay">ئىزاھات ۋاقىت پەرقى (ms)</string>
+    <string name="player_brightness">يورۇقلۇق</string>
+    <string name="player_volume">ئاۋاز</string>
+    <string name="sleep_off">تاقاق</string>
+    <string name="sleep_minutes">%1$d مىنۇت</string>
+    <string name="cast_offline_notice">تورسىز بىخەتەر ئۇلاش: سىستېمىنىڭ يەرلىك سىمسىز كۆرسىتىش (Wireless Display) كۆزنىكى ئېچىلىدۇ.</string>
+
+    <!-- Private Vault -->
+    <string name="vault_title">مەخپىي ھۆججەت قىسقۇچ (AES-256)</string>
+    <string name="vault_setup_pin">يېڭى 4–8 خانىلىق مەخپىي نومۇر (PIN) بېكىتىڭ</string>
+    <string name="vault_enter_pin">مەخپىي نومۇرنى كىرگۈزۈڭ</string>
+    <string name="vault_unlock_biometric">بارماق ئىزى بىلەن ئېچىش</string>
+    <string name="vault_pin_wrong">مەخپىي نومۇر خاتا. قايتا سىناڭ.</string>
+    <string name="vault_locked_out">كۆپ قېتىم خاتا كىرگۈزدىڭىز. %1$d سېكۇنت ساقلاڭ.</string>
+    <string name="vault_empty">مەخپىي قىسقۇچتا ھازىرچە ۋىدېئو يوق. بارلىق ھۆججەتلەر AES-256-GCM بىلەن يەرلىك مەخپىيلەشتۈرۈلىدۇ.</string>
+    <string name="vault_export_video">مەخپىيەتتىن چىقىرىش</string>
+    <string name="vault_secure_wipe">مەخپىي قىسقۇچنى پاكىز تازىلاش</string>
+
+    <!-- Settings & About -->
+    <string name="settings_language">ئەپ تىلى</string>
+    <string name="lang_ug">ئۇيغۇرچە (ئاساسىي)</string>
+    <string name="lang_ar">العربية (ئەرەبچە)</string>
+    <string name="lang_en">English (ئىنگلىزچە)</string>
+    <string name="settings_theme">كۆرۈنۈش ھالىتى</string>
+    <string name="theme_system">سىستېمىغا ئەگىشىش</string>
+    <string name="theme_light">كۈندۈزلۈك</string>
+    <string name="theme_dark">كېچىلىك</string>
+    <string name="settings_decoder">سۈكۈتتىكى دېكودلىغۇچ</string>
+    <string name="settings_data_sovereignty">سانلىق مەلۇمات ئىگىلىك ھوقۇقى</string>
+    <string name="settings_export_json">سانلىق مەلۇماتنى JSON قىلىپ زاپاسلاش</string>
+    <string name="settings_import_json">JSON زاپاس ھۆججىتىدىن ئەسلىگە كەلتۈرۈش</string>
+    <string name="settings_view_logs">يەرلىك خاتىرىلەرنى كۆرۈش (logs/)</string>
+    <string name="settings_about">قۇرال ھەققىدە</string>
+    <string name="about_description">HYR Player — UyghurAI گۇرۇپپىسى تەرىپىدىن شەرقىي تۈركىستانلىقلار ئۈچۈن ياسالغان، %100 تورسىز، ئېلانسىز، نۆل تېلېمېترىيەلىك كەسپىي ۋىدېئو قويغۇچ.</string>
+    <string name="about_version">نەشرى: v1.0.0</string>
+    <string name="about_security_badge">تور ئىجازىتى: نۆل • خىتاي SDK: نۆل • AES-256 مەخپىيلەشتۈرۈش</string>
+
+    <!-- Resilient Uyghur Error Messages -->
+    <string name="error_codec_unsupported">بۇ ۋىدېئو فورماتى قاتتىق دېتالدا قوللانمىدى. تەڭشەكتىن يۇمشاق دېتال (SW) دېكودلاشقا ئالماشتۇرۇپ سىناڭ.</string>
+    <string name="error_file_not_found">ۋىدېئو ھۆججىتى تېپىلمىدى ياكى يۆتكىۋېتىلگەن. تىزىملىكنى قايتا سىكانېرلاڭ.</string>
+    <string name="error_permission_denied">ھۆججەتنى ئوقۇش ئىجازىتى يوق. سىستېما تەڭشىكىدىن ساقلىغۇچ ئىجازىتىنى ئېچىڭ.</string>
+    <string name="error_generic_playback">ۋىدېئونى قويۇشتا مەسىلە كۆرۈلدى. ھۆججەتنىڭ بۇزۇلمىغانلىقىنى تەكشۈرۈپ قايتا سىناڭ.</string>
+    <string name="error_vault_crypto">مەخپىيلەشتۈرۈش جەريانىدا خاتالىق كۆرۈلدى. ئۈسكۈنىدە يېتەرلىك بوشلۇق بارلىقىنى تەكشۈرۈڭ.</string>
+    <string name="error_export_failed">زاپاسلاش مەغلۇپ بولدى. ساقلاش ئورنىغا يېزىش ئىجازىتى بارلىقىنى تەكشۈرۈڭ.</string>
+    <string name="success_export">سانلىق مەلۇمات مۇۋەپپەقىيەتلىك زاپاسلاندى.</string>
+    <string name="success_import">سانلىق مەلۇمات مۇۋەپپەقىيەتلىك ئەسلىگە كەلتۈرۈلدى.</string>
+</resources>
